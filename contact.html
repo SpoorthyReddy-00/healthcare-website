@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spoorthy Healthcare | Contact</title>
+  <meta name="description" content="Contact Spoorthy Healthcare to request an appointment or ask a question. Convenient scheduling and support." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="brand"><span class="logo">S</span> Spoorthy Healthcare</div>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="providers.html">Providers</a>
+      <a href="resources.html">Resources</a>
+      <a class="cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="panel">
+        <p class="badge">Appointments • Questions • Support</p>
+        <h1>Contact</h1>
+        <p class="sub">
+          Request an appointment or send a question. Our team will reply with available times and next steps.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#form">Request an Appointment</a>
+          <a class="btn ghost" href="resources.html">Patient Resources</a>
+        </div>
+      </div>
+
+      <div class="panel" aria-label="Contact details">
+        <div class="kpi"><span>Phone</span><strong>(205) 218-0524</strong></div>
+        <div class="kpi"><span>Hours</span><strong>Mon–Fri 9–5</strong></div>
+        <div class="kpi"><span>Location</span><strong>2000 2nd Ave, Birmingham, AL</strong></div>
+        <div class="kpi"><span>Response</span><strong>1–2 business days</strong></div>
+        <div class="hr"></div>
+        <p class="small">For emergencies, call 911 or go to the nearest ER.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="form">
+    <div class="container">
+      <h2>Request a visit</h2>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" autocomplete="name" required />
+          <div class="hint" id="nameHint" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <div class="hint" id="emailHint" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="reason">Reason for visit</label>
+          <select id="reason" name="reason" required>
+            <option value="">Select one</option>
+            <option>New patient appointment</option>
+            <option>Follow-up visit</option>
+            <option>Telehealth request</option>
+            <option>Billing/insurance question</option>
+          </select>
+          <div class="hint" id="reasonHint" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <div class="hint" id="messageHint" aria-live="polite"></div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" type="submit">Submit</button>
+          <a class="btn ghost" href="index.html">Back to Home</a>
+        </div>
+
+        <p class="small">
+          Please do not include sensitive medical details in this form. For urgent concerns, call 911 or go to the nearest ER.
+        </p>
+      </form>
+
+      <div class="card" style="margin-top:14px;">
+        <h3 style="margin:0 0 6px;">Location</h3>
+        <p class="small" style="margin-top:0;">
+          2000 2nd Ave, Birmingham, AL 35203
+        </p>
+        <div style="border:1px solid var(--border); border-radius:14px; overflow:hidden;">
+          <iframe
+            title="Map showing Birmingham Alabama"
+            src="https://www.google.com/maps?q=2000%202nd%20Ave%20Birmingham%20AL&output=embed"
+            width="100%"
+            height="320"
+            style="border:0; display:block;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p class="small">© Spoorthy Healthcare</p>
+    <p class="small">Contact • Appointments • Support</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
